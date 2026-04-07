@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    background: url("../images/bg.jpg");
+    background-size: cover;        
+    background-repeat: no-repeat;  
+    background-attachment: fixed;  
+}
+nav {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+.container {
+    background: rgba(255, 255, 255, 0.85); 
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+.grid {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background: blue;
+    color: white;
+    text-decoration: none;
+}
+form input, form select, form button {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 100%;
+}
+.success {
+    color: green;
+}
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.event-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card {
+    width: 250px;
+}
+select, input[type="date"] {
+    padding: 8px;
+    margin: 10px 5px;
+    border-radius: 5px;
+}

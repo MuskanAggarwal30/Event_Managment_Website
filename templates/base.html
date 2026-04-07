@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Event Management</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body style="
+    background: url('../static/images/bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;">
+        <nav style="text-align: center;">
+            <h1><b>Event Manager</b></h1>
+            <a href="/">Home</a>
+            <a href="/events">Events</a>
+            <a href="/register">Register</a>
+            <a href="/admin">Admin</a>
+        </nav>
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    </body>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</html>

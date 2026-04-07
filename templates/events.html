@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>All Events</h2>
+<input type="text" id="searchInput" placeholder="Search events..." onkeyup="searchEvents()">
+<select id="categoryFilter" onchange="filterEvents()">
+    <option value="">All Categories</option>
+    <option value="Music">Music</option>
+    <option value="Tech">Tech</option>
+    <option value="Art">Art</option>
+</select>
+<input type="date" id="dateFilter" onchange="filterEvents()">
+<div class="grid" id="eventGrid">
+    {% for event in events %}
+    <div class="card"
+    data-category="{{ event.category }}"
+    data-date="{{ event.date }}">
+    <img src="{{ url_for('static', filename='images/' + event.image) }}" class="event-img">
+    <h3 class="event-name">{{ event.name }}</h3>
+    <p><b>Date:</b> {{ event.date }}</p>
+    <p><b>Category:</b> {{ event.category }}</p>
+    <p><b>Venue:</b> {{ event.venue }}</p>
+    <a href="/register" class="btn">Register</a>
+</div>
+{% endfor %}
+
+</div>
+
+{% endblock %}

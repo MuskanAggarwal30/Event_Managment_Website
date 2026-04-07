@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Register for Event</h2>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <select name="event">
+        {% for event in events %}
+        <option>{{ event.name }}</option>
+        {% endfor %}
+    </select>
+
+    <input type="number" name="tickets" placeholder="Tickets" required>
+
+    <button type="submit">Submit</button>
+</form>
+
+{% endblock %}
