@@ -10,8 +10,9 @@ A dynamic web application built using Flask.
 - Event images
 
 ## Tech Stack
-- HTML, CSS, JavaScript
-- Python (Flask)
+- HTML, CSS, JavaScript for frontend
+- Python (Flask) for Backend
+- MySQL for Database
 
 ## Run Locally
 pip install flask  
